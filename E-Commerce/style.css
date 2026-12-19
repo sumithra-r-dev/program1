@@ -1,0 +1,8 @@
+h1 {
+  color: black;
+}
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
